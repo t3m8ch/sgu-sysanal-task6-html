@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сломанный телефон — макет интерфейса</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Задание 6 • Figma Prototype</p>
+          <h1>Макет сервиса «Сломанный телефон»</h1>
+          <p class="hero-text">
+            Набор ключевых экранов и уведомлений, собранный по ТЗ: создание комнаты,
+            очередь, запись хода, итоговая цепочка, монетизация и модерация.
+          </p>
+        </div>
+        <div class="hero-card">
+          <div class="hero-stat">
+            <span>Платформы</span>
+            <strong>iOS • Android • Web</strong>
+          </div>
+          <div class="hero-stat">
+            <span>Основной сценарий</span>
+            <strong>Запись → Искажение → Передача</strong>
+          </div>
+          <div class="hero-stat">
+            <span>Ограничение Free</span>
+            <strong>4–8 игроков</strong>
+          </div>
+        </div>
+      </header>
+
+      <main class="frames-grid">
+        <section class="frame-block">
+          <div class="frame-meta">
+            <p class="frame-kicker">Экран 01</p>
+            <h2>Главный экран и создание комнаты</h2>
+            <p>Закрывает сценарии быстрого старта, выбора тарифа и приглашения друзей.</p>
+          </div>
+
+          <article class="screen mobile-screen">
+            <div class="screen-top">
+              <span class="brand-badge">Broken Phone</span>
+              <span class="status-pill success">online</span>
+            </div>
+
+            <div class="welcome-card">
+              <p class="mini-label">Многопользовательская игра</p>
+              <h3>Передай фразу так, чтобы финал стал легендой</h3>
+              <p>
+                Голос проходит по цепочке, и каждый игрок слышит уже искажённую версию.
+              </p>
+            </div>
+
+            <div class="cta-stack">
+              <button class="primary-btn">Создать комнату</button>
+              <button class="secondary-btn">Войти по коду</button>
+            </div>
+
+            <div class="plan-card">
+              <div>
+                <p class="mini-label">Текущий тариф</p>
+                <strong>Free</strong>
+              </div>
+              <span class="plan-chip">до 8 игроков</span>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h4>Новая комната</h4>
+                <span class="accent-dot"></span>
+              </div>
+
+              <label class="field">
+                <span>Название комнаты</span>
+                <div class="input-shell">Пятничный хаос</div>
+              </label>
+
+              <label class="field">
+                <span>Режим</span>
+                <div class="segmented">
+                  <span class="segment active">С друзьями</span>
+                  <span class="segment">Публичная</span>
+                </div>
+              </label>
+
+              <label class="field">
+                <span>Лимит игроков</span>
+                <div class="input-shell">6 участников</div>
+              </label>
+
+              <div class="invite-box">
+                <div>
+                  <p class="mini-label">Код приглашения</p>
+                  <strong>BRKN-2048</strong>
+                </div>
+                <button class="ghost-btn">Скопировать</button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="frame-block">
+          <div class="frame-meta">
+            <p class="frame-kicker">Экран 02</p>
+            <h2>Лобби комнаты и очередь</h2>
+            <p>Показывает случайную цепочку, текущий статус раунда и готовность игроков.</p>
+          </div>
+
+          <article class="screen mobile-screen">
+            <div class="room-head">
+              <div>
+                <p class="mini-label">Комната</p>
+                <h3>Пятничный хаос</h3>
+              </div>
+              <div class="timer-card">
+                <span>Старт через</span>
+                <strong>00:18</strong>
+              </div>
+            </div>
+
+            <div class="queue-card">
+              <div class="panel-head">
+                <h4>Порядок хода</h4>
+                <span class="tag">Сформирован случайно</span>
+              </div>
+
+              <ol class="queue-list">
+                <li class="queue-item active">
+                  <span class="avatar coral">1</span>
+                  <div>
+                    <strong>Алина</strong>
+                    <p>Записывает стартовую фразу</p>
+                  </div>
+                </li>
+                <li class="queue-item">
+                  <span class="avatar amber">2</span>
+                  <div>
+                    <strong>Вы</strong>
+                    <p>Ваш ход через одного игрока</p>
+                  </div>
+                </li>
+                <li class="queue-item">
+                  <span class="avatar sky">3</span>
+                  <div>
+                    <strong>Илья</strong>
+                    <p>Ожидает запись</p>
+                  </div>
+                </li>
+                <li class="queue-item">
+                  <span class="avatar mint">4</span>
+                  <div>
+                    <strong>Ника</strong>
+                    <p>Ожидает запись</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h4>Статус комнаты</h4>
+                <span class="status-pill warn">готовность 4/6</span>
+              </div>
+              <div class="status-grid">
+                <div class="status-box">
+                  <span>Тариф</span>
+                  <strong>Free</strong>
+                </div>
+                <div class="status-box">
+                  <span>Искажение</span>
+                  <strong>Эхо + шум</strong>
+                </div>
+                <div class="status-box">
+                  <span>Переслушивание</span>
+                  <strong>1 раз</strong>
+                </div>
+                <div class="status-box">
+                  <span>Таймер хода</span>
+                  <strong>45 сек</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="frame-block">
+          <div class="frame-meta">
+            <p class="frame-kicker">Экран 03</p>
+            <h2>Запись голосового сообщения</h2>
+            <p>Основная форма хода: одно прослушивание входящего сообщения, запись и отправка.</p>
+          </div>
+
+          <article class="screen mobile-screen emphasis-screen">
+            <div class="recording-head">
+              <div>
+                <p class="mini-label">Ваш ход</p>
+                <h3>Передайте услышанное дальше</h3>
+              </div>
+              <div class="turn-timer">00:29</div>
+            </div>
+
+            <div class="incoming-card">
+              <div class="panel-head">
+                <h4>Входящее аудио</h4>
+                <span class="status-pill danger">1 прослушивание</span>
+              </div>
+              <div class="waveform">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <button class="secondary-btn wide">Прослушать сообщение</button>
+            </div>
+
+            <div class="record-circle">
+              <div class="record-core"></div>
+            </div>
+
+            <div class="record-actions">
+              <button class="ghost-btn">Проверить запись</button>
+              <button class="primary-btn">Отправить дальше</button>
+            </div>
+
+            <div class="hint-card">
+              <p class="mini-label">Правило раунда</p>
+              <p>
+                Если таймер закончится до отправки, раунд завершится досрочно для всей комнаты.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section class="frame-block">
+          <div class="frame-meta">
+            <p class="frame-kicker">Экран 04</p>
+            <h2>Уведомления и критические состояния</h2>
+            <p>Показывает заранее описанные системные сообщения о ходе, сбоях и лимитах.</p>
+          </div>
+
+          <article class="screen notification-board">
+            <div class="notice success">
+              <p class="mini-label">Push-уведомление</p>
+              <h3>До вашего хода 30 секунд</h3>
+              <p>Зайдите в комнату, подготовьте микрофон и дождитесь начала записи.</p>
+            </div>
+
+            <div class="notice warning">
+              <p class="mini-label">Системное сообщение</p>
+              <h3>Игрок временно недоступен</h3>
+              <p>Раунд поставлен на паузу. Остальные участники получили уведомление о сбое соединения.</p>
+            </div>
+
+            <div class="notice danger">
+              <p class="mini-label">Ограничение Free</p>
+              <h3>Лимит комнаты достигнут</h3>
+              <p>В бесплатной версии доступно до 8 игроков. Оформите подписку для расширения комнаты до 20.</p>
+            </div>
+
+            <div class="notice dark">
+              <p class="mini-label">Завершение раунда</p>
+              <h3>Время вышло, цепочка остановлена</h3>
+              <p>Система сохранила все доступные этапы, чтобы вы могли посмотреть промежуточный результат.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="frame-block wide-block">
+          <div class="frame-meta">
+            <p class="frame-kicker">Экран 05</p>
+            <h2>Финальный результат и экспорт</h2>
+            <p>Сравнение стартовой и финальной версии, история искажений и экспорт в контент для шеринга.</p>
+          </div>
+
+          <article class="screen desktop-screen">
+            <div class="desktop-topbar">
+              <div>
+                <p class="mini-label">Раунд завершён</p>
+                <h3>Цепочка превратила «Синий трактор едет в музей» в «Сладкий актёр едет за медузой»</h3>
+              </div>
+              <div class="export-actions">
+                <button class="ghost-btn">Скачать аудио</button>
+                <button class="primary-btn">Собрать видео цепочки</button>
+              </div>
+            </div>
+
+            <div class="desktop-content">
+              <div class="result-column">
+                <div class="result-card">
+                  <p class="mini-label">Исходная фраза</p>
+                  <strong>Синий трактор едет в музей</strong>
+                </div>
+                <div class="result-card accent">
+                  <p class="mini-label">Финальная версия</p>
+                  <strong>Сладкий актёр едет за медузой</strong>
+                </div>
+                <div class="player-panel">
+                  <div class="panel-head">
+                    <h4>Искажения раунда</h4>
+                    <span class="tag">4 этапа</span>
+                  </div>
+                  <ul class="chain-list">
+                    <li><span>01</span><p>Алина записала стартовую фразу без искажений</p></li>
+                    <li><span>02</span><p>Добавлен лёгкий шум и сжатие</p></li>
+                    <li><span>03</span><p>Поверх применено короткое эхо</p></li>
+                    <li><span>04</span><p>Финальное сообщение экспортировано в mp4</p></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-card">
+                <div class="panel-head">
+                  <h4>История цепочки</h4>
+                  <span class="status-pill success">готово к шерингу</span>
+                </div>
+                <div class="timeline">
+                  <div class="timeline-step">
+                    <div class="timeline-dot"></div>
+                    <div>
+                      <strong>Алина</strong>
+                      <p>«Синий трактор едет в музей»</p>
+                    </div>
+                  </div>
+                  <div class="timeline-step">
+                    <div class="timeline-dot"></div>
+                    <div>
+                      <strong>Вы</strong>
+                      <p>«Синий актёр едет в музей»</p>
+                    </div>
+                  </div>
+                  <div class="timeline-step">
+                    <div class="timeline-dot"></div>
+                    <div>
+                      <strong>Илья</strong>
+                      <p>«Сладкий актёр едет в музей»</p>
+                    </div>
+                  </div>
+                  <div class="timeline-step">
+                    <div class="timeline-dot"></div>
+                    <div>
+                      <strong>Ника</strong>
+                      <p>«Сладкий актёр едет за медузой»</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="frame-block wide-block">
+          <div class="frame-meta">
+            <p class="frame-kicker">Экран 06</p>
+            <h2>Кабинет модератора</h2>
+            <p>Отдельный интерфейс для работы с жалобами и блокировками, указанный в ТЗ.</p>
+          </div>
+
+          <article class="screen desktop-screen moderator-screen">
+            <aside class="sidebar">
+              <span class="brand-badge">Moderation</span>
+              <nav class="side-nav">
+                <a class="side-link active" href="#">Жалобы</a>
+                <a class="side-link" href="#">Пользователи</a>
+                <a class="side-link" href="#">Блокировки</a>
+                <a class="side-link" href="#">Логи инцидентов</a>
+              </nav>
+            </aside>
+
+            <div class="moderator-main">
+              <div class="desktop-topbar">
+                <div>
+                  <p class="mini-label">Очередь обработки</p>
+                  <h3>3 новые жалобы за последний час</h3>
+                </div>
+                <button class="ghost-btn">Экспорт отчёта</button>
+              </div>
+
+              <div class="moderation-grid">
+                <div class="complaints-list">
+                  <div class="complaint-card active">
+                    <strong>#CMP-1842</strong>
+                    <p>Жалоба на оскорбительный аудиофрагмент</p>
+                    <span class="tag">new</span>
+                  </div>
+                  <div class="complaint-card">
+                    <strong>#CMP-1838</strong>
+                    <p>Спам приглашениями в публичных комнатах</p>
+                    <span class="tag">in review</span>
+                  </div>
+                  <div class="complaint-card">
+                    <strong>#CMP-1831</strong>
+                    <p>Подозрение на обход блокировки</p>
+                    <span class="tag">high risk</span>
+                  </div>
+                </div>
+
+                <div class="complaint-detail">
+                  <div class="panel-head">
+                    <h4>Карточка жалобы</h4>
+                    <span class="status-pill warn">приоритет высокий</span>
+                  </div>
+
+                  <div class="detail-grid">
+                    <div class="detail-box">
+                      <span>Пользователь</span>
+                      <strong>user_4519</strong>
+                    </div>
+                    <div class="detail-box">
+                      <span>Комната</span>
+                      <strong>BRKN-2048</strong>
+                    </div>
+                    <div class="detail-box">
+                      <span>Причина</span>
+                      <strong>Оскорбительный контент</strong>
+                    </div>
+                    <div class="detail-box">
+                      <span>Статус</span>
+                      <strong>new</strong>
+                    </div>
+                  </div>
+
+                  <div class="audio-review">
+                    <p class="mini-label">Фрагмент аудио</p>
+                    <div class="waveform compact">
+                      <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                  </div>
+
+                  <div class="moderation-actions">
+                    <button class="ghost-btn">Отклонить жалобу</button>
+                    <button class="secondary-btn">Временная блокировка</button>
+                    <button class="primary-btn">Постоянная блокировка</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
